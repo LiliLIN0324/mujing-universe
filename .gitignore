@@ -36,6 +36,9 @@ public/works/zhuantang-yixun/
 #   走 Cloudflare Pages 同源分发，页面体积降到 1/10 左右。
 #   **源图仍在 R2 上，一个没删**；这条只是说明来历，别当垃圾清掉。
 
+# 本地原始宣传片源片等大媒体：不进 git / Pages，上线素材走 R2 图床
+assets/
+
 # 本机工具缓存与一次性 OCR 排查产物
 .trae/
 .wrangler/
