@@ -15,11 +15,7 @@
    ],
    "href": "https://mp.weixin.qq.com/s/gTTXleGPYlFpGGj0bmHA-w",
    "hrefLabel": "微信文章",
-   "image": "/r2/news/activity-caaea-2026-yanyi-gold/01.jpg",
-   "images": [
-    "/r2/news/activity-caaea-2026-yanyi-gold/01.jpg",
-    "/r2/news/activity-caaea-2026-yanyi-gold/02.jpg"
-   ]
+   "image": "/r2/news/activity-caaea-2026-yanyi-gold/01.jpg"
   },
   {
    "id": "activity-caaea-2026-paper-silver",
@@ -35,7 +31,11 @@
    ],
    "href": "https://mp.weixin.qq.com/s/tgZXIDo7XGJraXjECsctYA",
    "hrefLabel": "获奖公示",
-   "image": "/r2/news/activity-caaea-2026-paper-silver/01.jpg"
+   "image": "/r2/news/activity-caaea-2026-paper-silver/01.jpg",
+   "images": [
+    "/r2/news/activity-caaea-2026-paper-silver/01.jpg",
+    "/r2/news/activity-caaea-2026-paper-silver/02.jpg"
+   ]
   },
   {
    "id": "activity-huangchu-2026-gold",
